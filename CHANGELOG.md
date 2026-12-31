@@ -2,6 +2,13 @@
 
 This portfolio changelog records meaningful changes to the application and its engineering documentation. It is not a mirror of the private production source.
 
+## 31 December 2026 — isolated Twilio WhatsApp trial (in review)
+
+- Preserved the prior Meta Cloud API implementation for future authorized activation; selected Twilio for controlled developer testing, not as a bypass of provider verification.
+- Added a manually invoked, dry-run-by-default test harness limited to a single consenting test recipient. Customer messaging rejects the shared Sandbox sender; normal production delivery remains disabled pending an eligible sender and approved configuration.
+- Verified 43 backend unit tests, backend type checking and the isolated marketplace integration suite using synthetic records and mocked messaging providers.
+- Real-device trial delivery, production sender onboarding and deployment remain unverified. Email and in-app communication remain independent of WhatsApp.
+
 ## 31 December 2026 — Meta WhatsApp Cloud API integration (in review)
 
 - Prepared a direct WhatsApp Cloud API integration to reduce reliance on an intermediary messaging provider, while retaining an optional provider alternative.
