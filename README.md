@@ -48,6 +48,7 @@ Campus buying and selling often starts in messaging groups. Listings can be buri
 - [Direct seller payment workflow](docs/payment-workflow.md)
 - [Development journey and lessons](docs/development-journey.md)
 - [Release verification](docs/verification.md)
+- [Public changelog and update policy](CHANGELOG.md)
 - [Publication scope and copyright](COPYRIGHT.md)
 - [Security reporting](SECURITY.md)
 
