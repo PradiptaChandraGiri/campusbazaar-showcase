@@ -2,6 +2,13 @@
 
 This portfolio changelog records meaningful changes to the application and its engineering documentation. It is not a mirror of the private production source.
 
+## 31 December 2026 — Meta WhatsApp Cloud API integration (in review)
+
+- Prepared a direct WhatsApp Cloud API integration to reduce reliance on an intermediary messaging provider, while retaining an optional provider alternative.
+- Added signed event validation, consent-aware notification delivery, duplicate protection, and delivery/read-status monitoring.
+- Verified the mock-provider workflow using isolated synthetic data, 39 backend and 39 frontend unit tests, type checking, lint and frontend build. Existing marketplace payment and order checks passed in the isolated integration suite.
+- Production sender registration, approved templates, real-device delivery and browser/staging verification are pending; this is not a claim of live messaging.
+
 ## 31 December 2026 — notification reliability (in review)
 
 - Unified email transport, persistent delivery queue and administrative delivery-health view.
