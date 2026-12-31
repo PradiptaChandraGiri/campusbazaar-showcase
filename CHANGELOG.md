@@ -2,13 +2,14 @@
 
 This portfolio changelog records meaningful changes to the application and its engineering documentation. It is not a mirror of the private production source.
 
-## In development — notification and communication reliability
+## 31 December 2026 — notification reliability (in review)
 
-- Consolidation of email delivery paths and notification reliability improvements.
-- Exploration of opt-in WhatsApp assistance and delivery monitoring.
-- Existing personalized referral links and user communication preferences remain part of the design.
+- Unified email transport, persistent delivery queue and administrative delivery-health view.
+- Opt-in release announcements retain each subscriber's existing personalized referral link and unsubscribe option.
+- WhatsApp integration prepared behind opt-in and provider activation controls, including account linking, generic notification templates, local help and product search.
+- Backend and frontend builds, lint and type checks passed; 75 unit tests and 48 isolated integration checks passed using synthetic data and mocked messaging providers.
 
-These items are work in progress. Production availability, provider activation and end-to-end delivery are not claimed until verified.
+Browser testing, real provider delivery, configuration and production deployment remain pending. No real messaging or payment was performed during verification. This is an implementation milestone, not a live release.
 
 ## 31 December 2026 — Assistant and portfolio showcase
 
