@@ -2,12 +2,20 @@
 
 This portfolio changelog records meaningful changes to the application and its engineering documentation. It is not a mirror of the private production source.
 
-## 1 January 2027 — opt-in device alerts (in review)
+## 1 January 2027 — resilient first load and device notifications (live)
+
+- Public browsing no longer waits for a signed-in user's payment agreement lookup. Cached public listings remain available while the backend reconnects; bounded automatic retries, loading guidance and recoverable error screens improve first-load reliability.
+- Payment and consent submissions are never automatically retried. Protected checkout actions still require the existing agreement and server-side controls.
+- Passed 42 frontend unit tests, 50 backend unit tests, isolated integration and database checks, production build, lint and type checking. Synthetic 360px mobile and 1440px desktop tests confirmed browsing during a gateway outage and explicit consent before checkout.
+- Merged and deployed the tested release on Vercel and Render. Confirmed the live homepage renders listings and the backend health endpoint reports direct seller checkout available. Persistent device notification controls are deployed; physical device delivery has not been verified.
+- Corrected the free external backend monitor to use its health endpoint and created a separate frontend monitor at five-minute intervals. Backend monitor reported up; frontend monitor was initializing at verification time. Free hosting can still sleep after inactivity; no uptime guarantees or paid subscriptions are claimed.
+
+## 1 January 2027 — opt-in device alerts (pre-release verification)
 
 - Replaced restart-sensitive in-memory push subscriptions with account-scoped persistent device registration and a per-device delivery queue.
 - Added explicit enable/disable controls, generic lock-screen content, internal navigation, bounded retries, expired-device cleanup, and administrative delivery health. Reuses the existing PWA and Web Push infrastructure without a new paid messaging dependency.
 - Local frontend/backend type checks and 89 unit tests passed; isolated database checks covered repeat migration, event deduplication, recipient isolation and revocation.
-- Isolated CI passed backend database checks and desktop/mobile browser tests, including notification consent and opt-in/opt-out controls. Real-device delivery and production deployment remain unverified. This is not permanent WhatsApp automation; existing payment and email flows are unchanged.
+- Isolated CI passed backend database checks and desktop/mobile browser tests, including notification consent and opt-in/opt-out controls. At that pre-release stage, real-device delivery and production deployment were unverified. This is not permanent WhatsApp automation; existing payment and email flows are unchanged.
 
 ## 1 January 2027 — notification reliability and secure email release (live)
 
