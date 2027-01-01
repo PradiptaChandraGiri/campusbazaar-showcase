@@ -2,6 +2,13 @@
 
 This portfolio changelog records meaningful changes to the application and its engineering documentation. It is not a mirror of the private production source.
 
+## 1 January 2027 — device notification self-test (live)
+
+- Added an explicit self-test on an already enrolled device. The server checks account ownership and eligibility, uses a durable five-minute account cooldown, and queues a clearly labelled notification only for the selected device.
+- Verified isolated migration replay, recipient isolation, banned-account rejection, cooldown across devices and removal of prior jobs, mock delivery and desktop/mobile opt-in, self-test and opt-out.
+- 50 backend and 42 frontend unit tests, isolated integration, build, lint, type checks and responsive browser CI passed. Vercel and Render deployed the tested release; the live administrator view reports device push and email configured.
+- No actual physical-device delivery has been confirmed yet; an individual user must enable notification permission and receive their own test alert. Official WhatsApp production sender activation remains unavailable on the trial account; no unofficial client or paid upgrade was enabled.
+
 ## 1 January 2027 — resilient first load and device notifications (live)
 
 - Public browsing no longer waits for a signed-in user's payment agreement lookup. Cached public listings remain available while the backend reconnects; bounded automatic retries, loading guidance and recoverable error screens improve first-load reliability.
