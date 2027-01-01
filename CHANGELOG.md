@@ -7,7 +7,9 @@ This portfolio changelog records meaningful changes to the application and its e
 - Preserved the prior Meta Cloud API implementation for future authorized activation; selected Twilio for controlled developer testing, not as a bypass of provider verification.
 - Added a manually invoked, dry-run-by-default test harness limited to a single consenting test recipient. Customer messaging rejects the shared Sandbox sender; normal production delivery remains disabled pending an eligible sender and approved configuration.
 - Verified 43 backend unit tests, backend type checking and the isolated marketplace integration suite using synthetic records and mocked messaging providers.
-- Real-device trial delivery, production sender onboarding and deployment remain unverified. Email and in-app communication remain independent of WhatsApp.
+- Isolated desktop/mobile browser verification passed, including notification settings, announcement consent and assistant privacy boundaries.
+- Standalone Twilio Sandbox inbound and outbound messaging verified: the labeled test message reached the consenting test device and the provider reported it as read. This was not a deployed CampusBazaar integration.
+- Production sender onboarding, live integration and deployment remain pending. Email and in-app communication remain independent of WhatsApp.
 
 ## 31 December 2026 — Meta WhatsApp Cloud API integration (in review)
 
