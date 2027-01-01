@@ -2,6 +2,13 @@
 
 This portfolio changelog records meaningful changes to the application and its engineering documentation. It is not a mirror of the private production source.
 
+## 1 January 2027 — multilingual business messaging (in verification)
+
+- Added a controlled ten-option WhatsApp help menu with English, Hindi and Odia guides; explicit commands perform read-only guidance only. No third-party bot code, unofficial transport or private conversation memory was imported.
+- Prepared event-specific template routing for messages, offers, listings, orders and pickup; added signed Twilio delivery/read status handling, with duplicates and late status regression checked.
+- 111 backend unit tests and 51 isolated integration checks passed locally; frontend unit checks from the existing release passed 42/42. Native-language review, release CI and real sender delivery remain separate gates.
+- Official WhatsApp sender approval is still required. No WhatsApp template was submitted, no real messages were sent and no paid service was activated.
+
 ## 1 January 2027 — communication assistant safety (in verification)
 
 - Developed a local example-based intent classifier for the existing WhatsApp adapters with synthetic English, Hindi and Odia examples; no student messages or payment data used for training.
