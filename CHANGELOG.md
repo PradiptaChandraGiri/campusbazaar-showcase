@@ -2,7 +2,15 @@
 
 This portfolio changelog records meaningful changes to the application and its engineering documentation. It is not a mirror of the private production source.
 
-## 1 January 2027 — email transport hardening (in review)
+## 1 January 2027 — notification reliability and secure email release (live)
+
+- Rotated the mail credential and deployed the tested send-only transport. The production backend and frontend are live; the administrator's notification-health view reports email configured.
+- Verified actual staging inbox delivery through the backend, including rejection of invalid credentials and non-allowlisted recipients. Removed the temporary test environment before production cutover.
+- 47 backend and 39 frontend unit tests passed, along with isolated integration, type checking and responsive browser checks. Production health and direct seller checkout availability were confirmed.
+- Added persistent notification queues, delivery-health monitoring and consent-aware release announcements. No release announcement was broadcast as part of deployment.
+- Permanent Twilio WhatsApp sender activation remains pending provider onboarding and approval; outbound WhatsApp is disabled. A fresh production inbox-delivery test is still pending. Earlier entries below document historical development milestones.
+
+## 1 January 2027 — email transport hardening (staging milestone)
 
 - Prepared a separate, send-only mail bridge with server-held credentials and a restricted staging recipient. Ambiguous send outcomes are routed for review instead of automatically retried.
 - Added mock-service tests; 47 backend unit tests, type checking and isolated marketplace integration checks passed.
