@@ -2,6 +2,13 @@
 
 This portfolio changelog records meaningful changes to the application and its engineering documentation. It is not a mirror of the private production source.
 
+## 1 January 2027 — communication assistant safety (in verification)
+
+- Developed a local example-based intent classifier for the existing WhatsApp adapters with synthetic English, Hindi and Odia examples; no student messages or payment data used for training.
+- Curated read-only guidance, conservative abstention, sensitive-input handling, bounded catalog search and opt-out controls. Payment confirmation and other privileged operations remain outside the assistant.
+- 101 backend unit tests and type checking passed locally, including 51 new synthetic regression cases. These checks are not a measured real-world accuracy guarantee. GitHub CI and release verification remain pending.
+- No paid model API or new database schema is required. Official WhatsApp production authorization remains pending; neither a live sender nor an unofficial client was activated.
+
 ## 1 January 2027 — device notification self-test (live)
 
 - Added an explicit self-test on an already enrolled device. The server checks account ownership and eligibility, uses a durable five-minute account cooldown, and queues a clearly labelled notification only for the selected device.
