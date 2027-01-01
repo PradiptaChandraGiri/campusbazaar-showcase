@@ -2,6 +2,13 @@
 
 This portfolio changelog records meaningful changes to the application and its engineering documentation. It is not a mirror of the private production source.
 
+## 1 January 2027 — opt-in device alerts (in review)
+
+- Replaced restart-sensitive in-memory push subscriptions with account-scoped persistent device registration and a per-device delivery queue.
+- Added explicit enable/disable controls, generic lock-screen content, internal navigation, bounded retries, expired-device cleanup, and administrative delivery health. Reuses the existing PWA and Web Push infrastructure without a new paid messaging dependency.
+- Local frontend/backend type checks and 89 unit tests passed; isolated database checks covered repeat migration, event deduplication, recipient isolation and revocation.
+- Browser CI and real-device delivery verification remain pending. This is a development milestone, not a production release or a guarantee of permanent WhatsApp automation. Existing payment and email flows are unchanged.
+
 ## 1 January 2027 — notification reliability and secure email release (live)
 
 - Rotated the mail credential and deployed the tested send-only transport. The production backend and frontend are live; the administrator's notification-health view reports email configured.
