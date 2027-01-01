@@ -2,6 +2,12 @@
 
 This portfolio changelog records meaningful changes to the application and its engineering documentation. It is not a mirror of the private production source.
 
+## 1 January 2027 — email transport hardening (in review)
+
+- Prepared a separate, send-only mail bridge with server-held credentials and a restricted staging recipient. Ambiguous send outcomes are routed for review instead of automatically retried.
+- Added mock-service tests; 47 backend unit tests, type checking and isolated marketplace integration checks passed.
+- Saved the replacement in a separate staging project; no live permissions, customer mail, payment changes or deployment were activated. Permanent WhatsApp sender registration requires paid account onboarding and provider eligibility.
+
 ## 31 December 2026 — isolated Twilio WhatsApp trial (in review)
 
 - Preserved the prior Meta Cloud API implementation for future authorized activation; selected Twilio for controlled developer testing, not as a bypass of provider verification.
